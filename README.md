@@ -1,6 +1,6 @@
 # Personal Portfolio Website — Frontend Engineering Assignment
 
-A responsive personal portfolio website developed as **Task 1** of the Frontend Engineering course assignment. This project highlights my profile as a Software Engineering student, technical skills, and completed and ongoing projects[cite: 1].
+A responsive personal portfolio website developed as **Task 1** of the Frontend Engineering course assignment. This project highlights my profile as a Software Engineering student, technical skills, and completed and ongoing projects.
 
 ## 🚀 Live Demo
 * GitHub Repository: https://github.com/Mahir-boss
